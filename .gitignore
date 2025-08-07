@@ -1,0 +1,67 @@
+# =================================================================
+# 운영체제 및 에디터 (OS & Editors)
+# =================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains (IntelliJ, WebStorm, etc.)
+.idea/
+
+# =================================================================
+# 의존성 및 빌드 결과물 (Dependencies & Build Outputs)
+# =================================================================
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+.next/
+out/
+build/
+
+# Yarn Berry (PnP 모드)
+# Yarn Berry는 아래 디렉토리들을 git에 포함시켜 'Zero-Installs'를 구현합니다.
+# 따라서 느낌표(!)를 사용해 .gitignore 규칙에서 제외합니다.
+.yarn/*
+!.yarn/cache
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# 아래 파일 및 디렉토리는 git에 포함시키지 않습니다.
+.pnp.*
+
+# =================================================================
+# 환경 변수 및 민감한 정보 (Environment & Sensitive Files)
+# =================================================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =================================================================
+# 기타 로그 및 임시 파일 (Misc Logs & Temp Files)
+# =================================================================
+*.log
+*.tsbuildinfo
